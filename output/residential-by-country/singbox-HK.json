@@ -6,24 +6,24 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com",
+      "server": "42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com",
       "server_port": 443,
-      "password": "e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9",
+      "password": "203d1d64-3313-11ed-bb74-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com",
+        "server_name": "42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-      "server": "38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com",
+      "server": "dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com",
       "server_port": 443,
-      "password": "a305ac08-d136-11ee-b6db-f23c91cfbbc9",
+      "password": "6857f1bc-f27b-11ea-87ad-f23c913c8d2b",
       "tls": {
         "enabled": true,
-        "server_name": "38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com",
+        "server_name": "dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com",
         "insecure": true
       }
     },
@@ -36,7 +36,7 @@
       "tls": {
         "enabled": true,
         "server_name": "quick.634570.xyz",
-        "insecure": false
+        "insecure": true
       }
     },
     {

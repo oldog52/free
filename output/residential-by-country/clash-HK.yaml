@@ -5,20 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  server: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
+  server: 42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  sni: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
+  password: 203d1d64-3313-11ed-bb74-f23c9164ca5d
+  sni: 42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com
+  server: dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
-  sni: 38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com
+  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
+  sni: dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
   server: quick.634570.xyz
@@ -27,7 +27,7 @@ proxies:
   type: hysteria2
   password: alvin9999.com
   sni: quick.634570.xyz
-  skip-cert-verify: false
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
   server: 5641sdds.df6h451rh.xin
   port: 443
