@@ -22,7 +22,7 @@
     {
       "type": "vless",
       "tag": "🇵🇭 菲律宾 (Philippines) 03 - xiaohe",
-      "server": "217.119.143.9",
+      "server": "217.119.143.18",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -31,7 +31,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -43,7 +43,7 @@
     {
       "type": "vless",
       "tag": "🇵🇭 菲律宾 (Philippines) 04 - xiaohe",
-      "server": "217.119.143.18",
+      "server": "217.119.143.9",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -64,8 +64,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇭 菲律宾 (Philippines) 05 - xiaohe",
-      "server": "217.119.143.17",
-      "server_port": 11371,
+      "server": "217.119.143.10",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -77,8 +77,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇭 菲律宾 (Philippines) 06 - xiaohe",
-      "server": "217.119.143.10",
-      "server_port": 1270,
+      "server": "217.119.143.17",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -101,6 +101,29 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇵🇭 菲律宾 (Philippines) 08 - xiaohe",
+      "server": "104.21.5.98",
+      "server_port": 443,
+      "password": "22705007-a023-4356-a056-19b2817e44f8",
+      "tls": {
+        "enabled": true,
+        "server_name": "begof-qua3.shsshbssvsb.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/DEVCOP/19b2817e44f8/loc-0?ed=2048",
+        "headers": {
+          "Host": "begof-qua3.shsshbssvsb.workers.dev"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -111,7 +134,8 @@
         "🇵🇭 菲律宾 (Philippines) 04 - xiaohe",
         "🇵🇭 菲律宾 (Philippines) 05 - xiaohe",
         "🇵🇭 菲律宾 (Philippines) 06 - xiaohe",
-        "🇵🇭 菲律宾 (Philippines) 07 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 07 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 08 - xiaohe"
       ]
     },
     {
@@ -124,7 +148,8 @@
         "🇵🇭 菲律宾 (Philippines) 04 - xiaohe",
         "🇵🇭 菲律宾 (Philippines) 05 - xiaohe",
         "🇵🇭 菲律宾 (Philippines) 06 - xiaohe",
-        "🇵🇭 菲律宾 (Philippines) 07 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 07 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
